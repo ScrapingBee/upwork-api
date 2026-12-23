@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://www.scrapingbee.com/">
-    <img src="assets/upwork-api-banner.webp" alt="upwork-api" />
+    <img src="assets/upwork-api-banner.png" alt="upwork-api" />
   </a>
 </p>
 
